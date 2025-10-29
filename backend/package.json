@@ -1,0 +1,14 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "API server for the Gen AI creative agency platform",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node test/server.test.js"
+  },
+  "keywords": ["gen-ai", "agency", "automation"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
