@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NovaForge Creative Intelligence</title>
+    <link rel="stylesheet" href="../src/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__content">
+        <h1>NovaForge Creative Intelligence</h1>
+        <p>
+          A full-stack Gen AI agency enabling small to medium businesses to design, train, and scale
+          no-code LLM workflows.
+        </p>
+        <div class="hero__actions">
+          <a href="#packages" class="btn btn--primary">Explore Packages</a>
+          <a href="#contact" class="btn btn--secondary">Book a Strategy Call</a>
+        </div>
+      </div>
+      <div class="hero__badge">
+        <span>Assistants</span>
+        <span>Automations</span>
+        <span>Agents</span>
+      </div>
+    </header>
+
+    <main>
+      <section id="services" class="section">
+        <div class="section__header">
+          <h2>Agency Capabilities</h2>
+          <p>
+            Combine creative strategy, automation engineering, and safe AI operations in one
+            integrated studio.
+          </p>
+        </div>
+        <div id="services-grid" class="cards"></div>
+      </section>
+
+      <section id="packages" class="section section--alt">
+        <div class="section__header">
+          <h2>Training &amp; Build Packages</h2>
+          <p>Structured programs for every stage of your Gen AI adoption journey.</p>
+        </div>
+        <div id="packages-grid" class="cards cards--three"></div>
+      </section>
+
+      <section id="playbooks" class="section">
+        <div class="section__header">
+          <h2>Automation Playbooks</h2>
+          <p>Pre-built accelerators to launch AI-powered workflows in under 30 days.</p>
+        </div>
+        <div id="playbooks-grid" class="timeline"></div>
+      </section>
+
+      <section id="training" class="section section--alt">
+        <div class="section__header">
+          <h2>No-Code LLM Training Tracks</h2>
+          <p>
+            Personalized, instructor-led sprints tailored to your team roles and technical comfort
+            levels.
+          </p>
+        </div>
+        <div class="training-tracks">
+          <article class="training-track">
+            <h3>Strategist Path</h3>
+            <ul>
+              <li>Prompt frameworks for ideation, research, and editorial review.</li>
+              <li>Brand alignment playbooks and governance templates.</li>
+              <li>Metrics for measuring creative impact and ROI.</li>
+            </ul>
+          </article>
+          <article class="training-track">
+            <h3>Operations Path</h3>
+            <ul>
+              <li>Workflow mapping and automation design sprints.</li>
+              <li>Hands-on labs with Zapier, Make, n8n, and Airtable Automations.</li>
+              <li>Agent supervision tactics with human-in-the-loop review.</li>
+            </ul>
+          </article>
+          <article class="training-track">
+            <h3>Technical Pathfinder</h3>
+            <ul>
+              <li>Advanced prompt chaining and retrieval-augmented generation.</li>
+              <li>Evaluation harnesses for quality, safety, and bias mitigation.</li>
+              <li>Observation, logging, and continuous improvement dashboards.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="faqs" class="section">
+        <div class="section__header">
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div id="faqs-list" class="accordion"></div>
+      </section>
+
+      <section id="contact" class="section section--cta">
+        <div class="section__header">
+          <h2>Launch Your Gen AI Command Center</h2>
+          <p>Tell us about your goals and we will propose a roadmap within one business day.</p>
+        </div>
+        <form id="contact-form" class="contact-form">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div class="form-row">
+            <label for="company">Company</label>
+            <input type="text" id="company" name="company" />
+          </div>
+          <div class="form-row">
+            <label for="message">What are you hoping to build?</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary">Request Roadmap</button>
+          <p id="form-status" class="form-status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>NovaForge Creative Intelligence</strong>
+        <p>Assistants. Automations. Agents. Built with ethics-first Gen AI.</p>
+      </div>
+      <div>
+        <p>© <span id="year"></span> NovaForge Labs. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="../src/app.js" type="module"></script>
+  </body>
+</html>
